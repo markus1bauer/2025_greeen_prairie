@@ -111,12 +111,12 @@ graph <- ggplot() +
     aes(x = x, y = predicted, color = group,
         ymin = conf.low, ymax = conf.high),
     width = 0.0, linewidth = 0.4,
-    position = position_dodge(width = 0.8)
+    position = position_dodge(width = 0.5)
   ) +
   geom_point(
     data = data_model,
     aes(x, predicted, color = group),
-    size = 2, position = position_dodge(width = 0.8)
+    size = 2, position = position_dodge(width = 0.5)
   ) +
   #facet_grid(facet) +
   scale_y_continuous(limits = c(0, 8), breaks = seq(0, 10, 2)) +
