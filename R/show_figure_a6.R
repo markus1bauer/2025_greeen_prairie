@@ -114,7 +114,7 @@ graph <- ggplot() +
   geom_point(
     data = data %>% filter(type == "sites"),
     aes(x = axis1, y = axis2, color = treatment),
-    shape = 16, alpha = .8
+    shape = 16, alpha = .8, size = 3
   ) +
   geom_point(
     data = data %>% filter(type == "species"),
@@ -131,7 +131,7 @@ graph <- ggplot() +
   scale_color_manual(
     breaks = c("unseeded", "fall_0_33", "spring_0_33", "spring_1_33"),
     labels = c("Unseeded", "Fall", "Spring", "Spring +\nHerbicide"),
-    values = c("#21918c", "#440154", "#FFA500", "#FFA570")
+    values = c("#21918c", "#440154", "#FFA500", "#FF6F7D")
   ) +
   labs(
     x = "Axis 1", color = "Seeding", y = "Axis 2"
