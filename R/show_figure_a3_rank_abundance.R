@@ -74,7 +74,46 @@ data <- traits %>%
     by = "accepted_name"
     ) %>%
   mutate(n = replace_na(n, 0)) %>%
-  arrange(desc(n))
+  arrange(desc(n)) %>%
+  mutate(
+    accepted_name = str_replace(
+      accepted_name, "Penstemon hirsutus", "Penstemon hirsutus*"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Baptisia alba", "Baptisia alba*"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Solidago nemoralis", "Solidago nemoralis*"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Dalea purpurea", "Dalea purpurea*"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Eryngium yuccifolium", "Eryngium yuccifolium*"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Tradescantia ohiensis", "Tradescantia ohiensis*"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Liatris cylindracea", "Liatris cylindracea**"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Lupinus perennis", "Lupinus perennis**"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Silphium terebinthinaceum", "Silphium terebinthinaceum**"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Solidago juncea", "Solidago juncea**"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Symphyotrichum oolentangiense",
+      "Symphyotrichum oolentangiense**"
+      ),
+    accepted_name = str_replace(
+      accepted_name, "Symphyotrichum urophyllum", "Symphyotrichum urophyllum**"
+      )
+  )
 
 
 
@@ -100,7 +139,7 @@ graph_a <- data %>%
     ) +
   scale_y_continuous(limits = c(0, 60), breaks = seq(0, 60, 5)) +
   scale_fill_manual(
-    values = c("#fde725", "#5ec962", "#21918c", "#3b528b", "#440154")
+    values = c("#5ec962", "#21918c", "#3b528b", "#440154")
   ) +
   labs(
     x = "", y = "Number of plots with occurences [#]", fill = "Pool size [#]"

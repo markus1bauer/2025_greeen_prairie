@@ -132,7 +132,7 @@ centroid <- data %>%
 graph_a <- ggplot(
   data = centroid, aes(x = mean1, y = mean2, color = treatment, label = year)
 ) +
-  geom_point(shape = 16, alpha = 1, size = 2) +
+  geom_point(shape = 16, alpha = 1, size = 2.2) +
   geom_errorbar(
     aes(ymin = mean2 - se2, ymax = mean2 + se2, color = treatment),
     width = 0, alpha = 0.5

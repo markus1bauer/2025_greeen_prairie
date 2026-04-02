@@ -93,7 +93,7 @@ data <- model %>%
     id = str_replace(id, "height", "Height"),
     id = str_replace(id, "seedmass", "Seed mass"),
     id = str_replace(id, "cover_seeded_grass", "Cover seeded grass"),
-    id = str_replace(id, "cover_non_seeded", "Cover non-seeded sp."),
+    id = str_replace(id, "cover_non_seeded", "Cover non-seeded species"),
     id = str_replace(id, "water_cap", "Water caption"),
     type = if_else(
       id %in% c("Fall", "Spring", "Spring + Herbicide"), "environment_factor", type
