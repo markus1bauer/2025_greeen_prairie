@@ -1,4 +1,4 @@
-# Data and code for Bauer et al. (prepared) GREEEN prairie
+# Data and code for Bauer et al. (submitted) GREEEN prairie
 
 *Markus Bauer* <a href="https://orcid.org/0000-0001-5372-4174"><img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16"/></a>
 *Anna M. Groves* <a href="https://orcid.org/0000-0002-4063-197X"><img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16"/></a>
@@ -8,7 +8,7 @@
 
 Data and code for:
 
-Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (xxx) __xxx__ &ndash; *xxx* xxx, xxx&ndash;xxx.
+Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (submitted) __xxx__ &ndash; *xxx* xxx, xxx&ndash;xxx.
 
 [![DOI:xxx](http://img.shields.io/badge/DOI-xxx-informational.svg)](https://doi.org/xxx)
 
@@ -52,11 +52,11 @@ When using the **data available** in this repository, please cite the original p
 
 **Publication**
 
-> Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (xxx) xxx. &ndash; *xxx* xx, xxx&ndash;xxx.. <https://doi.org/xxx>
+> Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (submitted) xxx. &ndash; *xxx* xx, xxx&ndash;xxx.. <https://doi.org/xxx>
 
 **Dataset**
 
-> Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (2026) Data and code for Bauer et al. (prepared) (v1.0.0) [Data set]. &ndash; *Zenodo*. [https://doi.org/10.5281/zenodo.18760448](https://doi.org/10.5281/zenodo.18760448)
+> Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (2026) Data and code for Bauer et al. (submitted) (v0.2.0) [Data set]. &ndash; *Zenodo*. [https://doi.org/10.5281/zenodo.18760447](https://doi.org/10.5281/zenodo.18760447)
 
 This dataset will also be linked to PANGAEA
 > Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (xxx) xxx. &ndash; *PANGAEA*. https://doi.org/xxx
