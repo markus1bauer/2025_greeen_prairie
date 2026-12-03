@@ -6,5 +6,5 @@ id_tin,This is an ID of the soil sample per site (not unique across sites),NA,di
 tinfilter_g,weight of the tin filter + the filter paper,NA,gram,real,numeric,NA,NA
 soil_soaked_g,weight of the moist soil,NA,gram,real,numeric,NA,NA
 soil_dried_g,weight of the dry soil,NA,gram,real,numeric,NA,NA
-water_cap,calculated water capacity = [(soil_soaked - tinfilter) - (soil_dried - tinfilter)] / (soil_dried - tinfilter),NA,NA,real,numeric,NA,NA
+water_cap,calculated water capacity = [(soil_soaked - tinfilter) - (soil_dried - tinfilter)] / (soil_dried - tinfilter),NA,dimensionless,real,numeric,NA,NA
 notes,further comments,NA,NA,NA,character,NA,NA
