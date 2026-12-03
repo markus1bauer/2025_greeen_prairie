@@ -1,8 +1,8 @@
 ﻿attributeName,attributeDefinition,formatString,unit,numberType,type,factor,comment
 name,botanical species name,NA,NA,NA,character,NA,nomenclature World Flora Online
-generative_height,,NA,meter,real,numeric,NA,NA
-vegetative_height,,NA,meter,real,numeric,NA,NA
-leaf_area_excl_petiole,,NA,centiMeterSquared,real,numeric,NA,NA
-leaf_area_incl_petiole,,NA,centiMeterSquared,real,numeric,NA,NA
-sla_excl_petiole,,NA,centiMeterSquaredPerGram,real,numeric,NA,TRY ID: 3115 / GIFT ID: 4.1.3
-sla_incl_petiole,,NA,centiMeterSquaredPerGram,real,numeric,NA,TRY ID: 3116 / GIFT ID: 4.1.3
+generative_height,,NA,meter,real,numeric,NA,TRY database ID  3107 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)
+vegetative_height,,NA,meter,real,numeric,NA,Trait ID of GIFT database: 1.6.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213) and of TRY database ID 3106 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)
+leaf_area_excl_petiole,,NA,centiMeterSquared,real,numeric,NA,Trait ID of GIFT database: 4.4.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213) and of TRY database ID 3109 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)
+leaf_area_incl_petiole,,NA,centiMeterSquared,real,numeric,NA,Trait ID of GIFT database: 4.4.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213) and of TRY database ID 3111 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)
+sla_excl_petiole,,NA,centiMeterSquaredPerGram,real,numeric,NA,TRY ID: 3115 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904) / GIFT ID: 4.1.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213)
+sla_incl_petiole,,NA,centiMeterSquaredPerGram,real,numeric,NA,TRY ID: 3116 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904) / GIFT ID: 4.1.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213)

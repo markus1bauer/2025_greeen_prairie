@@ -15,7 +15,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(patchwork)
 
@@ -42,6 +41,6 @@ graph_a / (graph_b + graph_c) +
 
 ### Save ###
 ggsave(
-  here("outputs", "figures", "figure_1_300dpi_12x10cm.tiff"),
+  here::here("outputs", "figures", "figure_1_300dpi_12x10cm.tiff"),
   dpi = 300, width = 12, height = 10, units = "cm"
 )

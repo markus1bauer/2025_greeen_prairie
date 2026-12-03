@@ -2,10 +2,10 @@
 # GREEEN prairie project
 # Site NW Station
 # Show figure ####
-# Establishment rate ~ pool size * seeding time
+# Target species cover ~ pool size * seeding time
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 # Markus Bauer
-# 2026-02-12
+# 2026-12-03
 
 
 
@@ -16,7 +16,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(ggeffects)
 library(ggbeeswarm)
@@ -46,7 +45,7 @@ theme_mb <- function() {
 
 #### Load data ###
 data <- read_csv(
-  here("data", "processed", "data_processed_sites.csv"),
+  here::here("data", "processed", "data_processed_sites.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types = cols(
     .default = "?",
     id_plot_year = "f",
@@ -72,7 +71,7 @@ data <- read_csv(
     richness_type == "seeded_richness",
     !(treatment_id %in% c("2", "4"))
   ) %>%
-  mutate(y = establishment_rate)
+  mutate(y = (cover_seeded_forbs + cover_seeded_grass) / cover_total)
 
 
 
@@ -95,14 +94,14 @@ graph <- ggplot(
   ) +
   labs(
     x = "Seeded species pool [#]", fill = "Planting season",
-    y = expression(Establishment ~ rate),
+    y = expression(Target ~ species ~ cover ~ ratio),
     title = "NW Station"
   ) +
   theme_mb();graph
 
 ### Save ###
 ggsave(
-  here("outputs", "figures", "figure_a4b_300dpi_6x4cm.tiff"),
+  here::here("outputs", "figures", "figure_s6b_300dpi_6x4cm.tiff"),
   dpi = 300, width = 6, height = 4, units = "cm"
 )
 

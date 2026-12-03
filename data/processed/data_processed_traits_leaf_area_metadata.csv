@@ -1,4 +1,4 @@
 ﻿attributeName,attributeDefinition,formatString,unit,numberType,type,factor,comment
 folder,this is the folder where the photos are stored,NA,NA,NA,character,NA,NA
 sample,sample ID with project and site and date and site and species and plot number,NA,NA,NA,character,NA,NA
-total.leaf.area,the calculated total leaf area,NA,centiMeterSquared,real,numeric,NA,calculated with _prepare_data_leaf_area_calculator.R
+total.leaf.area,the calculated total leaf area,NA,centiMeterSquared,real,numeric,NA,"calculated with _prepare_data_leaf_area_calculator.R / Trait Ids 3109, 3111 of TRY database (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904) and ID 4.4.3 of GIFT database (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213)"

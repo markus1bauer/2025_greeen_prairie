@@ -15,7 +15,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(ggeffects)
 library(ggbeeswarm)
@@ -45,7 +44,7 @@ theme_mb <- function() {
 
 #### Load data ###
 sites <- read_csv(
-  here("data", "processed", "data_processed_sites.csv"),
+  here::here("data", "processed", "data_processed_sites.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types = cols(
     .default = "?",
     id_plot_year = "f",
@@ -78,7 +77,7 @@ sites <- read_csv(
   mutate(y = richness_1qm + richness_25qm)
 
 ### * Model ####
-load(file = here("outputs", "models", "model_richness_pool_sws_2.Rdata"))
+load(file = here::here("outputs", "models", "model_richness_pool_sws_2.Rdata"))
 m <- m2
 m@call
 

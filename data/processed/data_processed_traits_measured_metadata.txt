@@ -1,0 +1,14 @@
+GREEEN project. Traits measuremnts
+2026-07-14
+
+Bauer M, Groves AM, Isaacs R, Landis DA, Brudvig LA (2026) Data and code for Bauer et al. (submitted) (v0.2.0) [Data set]. – Zenodo. https://doi.org/10.5281/zenodo.18760447
+
+Person who measured:
+Markus Bauer
+markus1.bauer@tum.de
+Technical University Munich
+
+Amount of measurements (1 per individual) behind averaged trait values in provided dataset:
+Solidago speciosa (vegetative_height, generative_height): n = 2
+Desmodium illinoense (vegetative_height, generative_height): n = 28
+Drymocallis arguta (leaf_area, sla): n = 12

@@ -1,6 +1,6 @@
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 # GREEEN prairie project
-# Site SW Station
+# Site Lux Arbor
 # Show figure ####
 # Establishment rate ~ pool size * seeding time
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -16,7 +16,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(ggeffects)
 library(ggbeeswarm)
@@ -36,7 +35,7 @@ theme_mb <- function() {
                               color = "black"),
     axis.line = element_line(),
     legend.key = element_rect(fill = "white"),
-    legend.position = "right",
+    legend.position = "bottom",
     legend.text = element_text(size = 9),
     legend.margin = margin(0, 0, 0, 0, "cm"),
     plot.margin = margin(0, 0, 0, 0, "cm"),
@@ -46,7 +45,7 @@ theme_mb <- function() {
 
 #### Load data ###
 data <- read_csv(
-  here("data", "processed", "data_processed_sites.csv"),
+  here::here("data", "processed", "data_processed_sites.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types = cols(
     .default = "?",
     id_plot_year = "f",
@@ -68,7 +67,7 @@ data <- read_csv(
   )
 ) %>%
   filter(
-    site == "SW Station",
+    site == "Lux Arbor",
     richness_type == "seeded_richness",
     !(treatment_id %in% c("2", "4"))
   ) %>%
@@ -82,35 +81,27 @@ data <- read_csv(
 
 
 
-graph <- ggplot(
+(graph_a <- ggplot(
   data = data,
   aes(x = seeded_pool, y = y, fill = seeding_time)
-) +
-  geom_boxplot() +
-  scale_y_continuous(limits = c(0, 1), breaks = seq(0, 1, .2)) +
-  scale_fill_manual(
-    breaks = c("fall", "spring"),
-    labels = c("Autumn", "Spring"),
-    values = c("#440154", "#FFA500")
   ) +
-  labs(
-    x = "Seeded species pool [#]", fill = "Planting season",
-    y = expression(Establishment ~ rate),
-    title = "SW Station"
-  ) +
-  theme_mb();graph
+    geom_boxplot() +
+    facet_grid(~year) +
+    scale_y_continuous(limits = c(0, 1), breaks = seq(0, 1, .2)) +
+    scale_fill_manual(
+      breaks = c("fall", "spring"),
+      labels = c("Autumn", "Spring"),
+      values = c("#440154", "#FFA500")
+    ) +
+    labs(
+      x = "Seeded species pool [#]", fill = "Planting season",
+      y = expression(Establishment ~ rate),
+      title = "Lux Arbor"
+      ) +
+    theme_mb())
 
 ### Save ###
 ggsave(
-  here("outputs", "figures", "figure_a4c_300dpi_6x4cm.tiff"),
-  dpi = 300, width = 6, height = 4, units = "cm"
-)
-
-graph_c <- graph +
-  guides(fill = FALSE) +
-  theme(
-    axis.text.y = element_blank(),
-    axis.ticks.y = element_blank(),
-    axis.line.y = element_blank(),
-    axis.title.y = element_blank()
-  ); graph_c
+  here::here("outputs", "figures", "figure_s3a_300dpi_16x5cm.tiff"),
+  dpi = 300, width = 16, height = 5, units = "cm"
+  )

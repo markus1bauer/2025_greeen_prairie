@@ -3,11 +3,11 @@ accepted_name,botanical name with the nomenclature in accepted_name_url column,N
 family,family of the species according to accepted_name_url column,NA,NA,NA,character,NA,NA
 seeded,marks species which were part of the seeded species pools,NA,NA,NA,factor,1 = yes,NA
 pool_size,seeded species pool size,NA,NA,NA,factor,6 / 12 / 18 / 33,NA
-height,plant height of the species,NA,meter,real,numeric,NA,NA
-seedmass,seed mass of the species,NA,gram,real,numeric,NA,NA
-sla,specific leaf area,NA,centiMeterSquaredPerGram,real,numeric,NA,NA
-lifeform,life form of the species,NA,NA,NA,factor,graminoid / shrub / forb,NA
-taxonomic_status,is the species name accepted or a synonym?,NA,NA,NA,factor,Accepted / Synonym,NA
+height,plant height of the species,NA,meter,real,numeric,NA,see R/_prepare_data.R / Section 2 Traits from databases / e.g. Trait ID of GIFT database: 1.6.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213) and of TRY database ID 3106 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)
+seedmass,seed mass of the species,NA,gram,real,numeric,NA,see R/_prepare_data.R / Section 2 Traits from databases / e.g. Trait ID of GIFT database: 3.2.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213) and of TRY database ID 26 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)
+sla,specific leaf area,NA,centiMeterSquaredPerGram,real,numeric,NA,"see R/_prepare_data.R / Section 2 Traits from databases / e.g. Trait ID of GIFT database: 4.1.3 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213) and of TRY database the IDs 3115, 3116, 3117 (Kattge et al. (2020) Glo Change Biol https://doi.org/10.1111/gcb.14904)"
+lifeform,life form of the species,NA,NA,NA,factor,graminoid / shrub / forb,e.g. Trait ID of GIFT database: 1.2.2 (Denelle et al. (2023) Methods Ecol Evol https://doi.org/10.1111/2041-210X.14213)
+taxonomic_status,is the species name accepted or a synonym?,NA,NA,NA,factor,Accepted / Synonym,"Maitner, Boyle & Efren: TNRS package https://doi.org/10.32614/CRAN.package.TNRS / uses Boyle et al. (2013) BMC Bioinformatics https://doi.org/10.1186/1471-2105-14-16"
 accepted_name_rank,the rank of the species name,NA,NA,NA,factor,species / genus,NA
 source,the name of the nomenclature,NA,NA,NA,factor,wcvp = World Checklist of Vascular Plants / wfo = World Flora Online,NA
 accepted_name_url,the link to the taxonomic backbone,NA,NA,NA,character,NA,NA

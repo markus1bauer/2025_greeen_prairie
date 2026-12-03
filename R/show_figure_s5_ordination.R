@@ -15,7 +15,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(ade4)
 library(ggplot2)
@@ -48,7 +47,7 @@ theme_mb <- function() {
 ### Load data ####
 
 sites <- read_csv(
-  here("data", "processed", "data_processed_sites.csv"),
+  here::here("data", "processed", "data_processed_sites.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types =
     cols(
       .default = "?",
@@ -70,7 +69,7 @@ sites <- read_csv(
 
 ### * Model ####
 model <- read_csv(
-  here("outputs", "models", "model_rlq_timing_herbicide_lux_arbor.csv"),
+  here::here("outputs", "models", "model_rlq_timing_herbicide_lux_arbor.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types = cols(
     .default = "?",
     type = "f"
@@ -141,6 +140,6 @@ graph <- ggplot() +
 
 ### Save ###
 ggsave(
-  here("outputs", "figures", "figure_a6_300dpi_16x14cm.tiff"),
+  here::here("outputs", "figures", "figure_s5_300dpi_16x14cm.tiff"),
   dpi = 300, width = 16, height = 14, units = "cm"
 )

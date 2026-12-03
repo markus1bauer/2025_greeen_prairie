@@ -1,10 +1,10 @@
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 # GREEEN prairie project
 # Show figure ####
-# Establishment rate ~ pool size * seeding time
+# Target species cover ~ pool size * seeding time
 #++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 # Markus Bauer
-# 2026-02-12
+# 2026-12-03
 
 
 
@@ -15,7 +15,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(patchwork)
 
@@ -40,6 +39,6 @@ graph_a / (graph_b + graph_c) +
 
 ### Save ###
 ggsave(
-  here("outputs", "figures", "figure_a4_300dpi_16x10cm.tiff"),
+  here::here("outputs", "figures", "figure_s6_300dpi_16x10cm.tiff"),
   dpi = 300, width = 16, height = 10, units = "cm"
 )

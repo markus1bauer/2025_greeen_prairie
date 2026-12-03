@@ -15,7 +15,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 
 ### Start ###
@@ -37,7 +36,7 @@ theme_mb <- function() {
 
 #### Load data ###
 species <- read_csv(
-  here("data", "processed", "data_processed_species.csv"),
+  here::here("data", "processed", "data_processed_species.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types = cols(.default = "?")
 ) %>%
   mutate(
@@ -47,14 +46,14 @@ species <- read_csv(
 
 
 traits <- read_csv(
-  here("data", "processed", "data_processed_traits.csv"),
+  here::here("data", "processed", "data_processed_traits.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types = cols(.default = "?")
 ) %>%
   mutate(pool_size = factor(replace_na(pool_size, 0))) %>%
   filter(seeded == "1" & family != "Poaceae")
 
 sites <- read_csv(
-  here("data", "processed", "data_processed_sites.csv"),
+  here::here("data", "processed", "data_processed_sites.csv"),
   col_names = TRUE, na = c("na", "NA", ""), col_types =
     cols(
       .default = "?",
@@ -111,6 +110,6 @@ graph_a <- data %>%
 
 ### Save ###
 ggsave(
-  here("outputs", "figures", "figure_a5_300dpi_16x12cm.tiff"),
+  here::here("outputs", "figures", "figure_s4_300dpi_16x12cm.tiff"),
   dpi = 300, width = 16, height = 12, units = "cm"
 )

@@ -901,7 +901,7 @@ trait_ids <- c("1.2.2", "1.6.3", "3.2.3", "4.1.3")
 # )
 
 data_gift <- read_csv(
-  here("data", "processed","data_gift.csv"),
+  here("data", "processed","data_gift.csv"), # load this file
   col_types = cols(
     .default = "?",
     cv_4.1.3 = "d",

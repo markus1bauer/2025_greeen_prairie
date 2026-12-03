@@ -15,7 +15,6 @@
 
 
 ### Packages ###
-library(here)
 library(tidyverse)
 library(sf)
 
@@ -47,7 +46,7 @@ sites <- data.frame(
 ) %>% 
   st_as_sf(coords = c("longitude", "latitude"), crs = 4326)
 
-ecoregions <- st_read(here("data", "raw", "ecoregions2017.shp")) %>%
+ecoregions <- st_read(here::here("data", "raw", "ecoregions2017.shp")) %>%
   st_transform(crs = 4326) %>%
   filter(
     ECO_NAME == "Southern Great Lakes forests" |
@@ -137,7 +136,7 @@ graph_sites <- ggplot() +
 # ggsave(
 #   "figure_a1_map_ecoregions_300dpi_12x15cm.tiff",
 #   dpi = 300, width = 12, height = 15, units = "cm",
-#   path = here("outputs", "figures")
+#   path = here::here("outputs", "figures")
 # )
 
 
@@ -184,7 +183,7 @@ graph_sites <- ggplot() +
 ### Save -----------------------------------------------------------------------
 
 ggsave(
-  "figure_a1_map_elevation_300dpi_15x9cm.tiff",
+  "figure_s1_map_elevation_300dpi_15x9cm.tiff",
   dpi = 300, width = 15, height = 9, units = "cm",
-  path = here("outputs", "figures")
+  path = here::here("outputs", "figures")
 )
