@@ -4,7 +4,7 @@ site,The experiment was replicated at three sites,NA,NA,NA,factor,Lux Arbor / NW
 year,year of taking the soil sample,YYYY,NA,NA,date,NA,NA
 id_tin,This is an ID of the soil sample per site (not unique across sites),NA,dimensionless,integer,numeric,NA,NA
 tinfilter_g,weight of the tin filter + the filter paper,NA,gram,real,numeric,NA,NA
-soil_soaked_g,weight of the moist soil,NA,gram,real,numeric,NA,NA
-soil_dried_g,weight of the dry soil,NA,gram,real,numeric,NA,NA
+soil_soaked_g,wet weight which is saturated with water after sitting in a water bath for 24 hours (soaking water up from the base) ,NA,gram,real,numeric,NA,NA
+soil_dried_g,weight of the dry soil which was dried for 72 hours in a oven at 105 degree C,NA,gram,real,numeric,NA,NA
 water_cap,calculated water capacity = [(soil_soaked - tinfilter) - (soil_dried - tinfilter)] / (soil_dried - tinfilter),NA,dimensionless,real,numeric,NA,NA
 notes,further comments,NA,NA,NA,character,NA,NA
